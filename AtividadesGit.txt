@@ -1,0 +1,39 @@
+1. O que é o Git?
+
+R: É um sistema que controla e registra as mudanças de um projeto no computador.
+
+2. Para que serve o GitHub?
+
+R: Serve para guardar projetos do Git na internet e compartilhar com outras pessoas.
+
+3. O que é um repositório?
+
+R: É o lugar onde o projeto fica guardado, na máquina ou no GitHub.
+
+4. O que é um commit?
+
+R: É um registro das mudanças feitas no projeto.
+
+5. Para que serve o comando git add?
+
+R: Para selecionar os arquivos que vão entrar no próximo commit.
+
+6. O que o comando git push faz?
+
+R: Envia as mudanças da sua máquina para o GitHub.
+
+7. O que significa “clonar um repositório”?
+
+R: Baixar uma cópia completa de um projeto do GitHub para o seu computador.
+
+8. O que é uma branch?
+
+R: É uma versão separada do projeto usada para testar ou criar algo sem mexer na principal.
+
+9. O que é um Pull?
+
+R: É trazer para sua máquina as alterações que estão no GitHub.
+
+10. Qual a diferença entre Git e GitHub?
+
+R: Git é o programa que controla versões. GitHub é o site que guarda esses projetos online.
